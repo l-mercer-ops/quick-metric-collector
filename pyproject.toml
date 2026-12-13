@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quick-metric-collector"
+version = "0.7.7"
+description = "Lightweight Python CLI utility (785454) for metric collector with clean stdout formatting."
+authors = [{ name = "l-mercer-ops" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.scripts]
+metric-collector = "metric_collector.cli:main"
