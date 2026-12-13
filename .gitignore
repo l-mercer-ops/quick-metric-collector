@@ -1,0 +1,12 @@
+# l-mercer-ops local ignores (785454)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+coverage.xml
+*.log
